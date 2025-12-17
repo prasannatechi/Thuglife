@@ -1,0 +1,485 @@
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\bin\Debug\Mahil.exe.config
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.exe
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.xml
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.pdb
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\bin\Debug\Mahil.exe
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\bin\Debug\Mahil.pdb
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\bin\Debug\Mahil.xml
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Bill.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Invoice.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Purchase_Return.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Sales_Return.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Form1.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Emp_Page.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Home.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Login_Page.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Customer_Master.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Product_Master.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Rate_Master.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Stock_Master.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Vendor_Master.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Resources.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.password_Manager.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Copy_Bill.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.CustomerReport_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Product_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Purchase_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Purchase_Return_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Sales_Rep.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Sales_Report_Particulars.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Sales_Return_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Stock_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Vendor_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Sales_Report_list.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.SplashScreen2.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ThugLife\ThugLife\ThugLife\obj\Debug\ThugLife.vbproj.GenerateResource.Cache
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\bin\Debug\Mahil.exe.config
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.exe
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.xml
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.pdb
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\bin\Debug\Mahil.exe
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\bin\Debug\Mahil.pdb
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\bin\Debug\Mahil.xml
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Bill.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Invoice.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Purchase_Return.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Sales_Return.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Form1.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Emp_Page.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Home.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Login_Page.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Customer_Master.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Product_Master.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Rate_Master.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Stock_Master.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Vendor_Master.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Resources.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.password_Manager.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Copy_Bill.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.CustomerReport_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Product_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Purchase_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Purchase_Return_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Sales_Rep.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Sales_Report_Particulars.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Sales_Return_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Stock_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Vendor_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.Sales_Report_list.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\Mahil.SplashScreen2.resources
+C:\Documents and Settings\Pearl Sys\Desktop\ALL FILES\ThugLife\ThugLife\ThugLife\obj\Debug\ThugLife.vbproj.GenerateResource.Cache
+E:\VP\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe.config
+E:\VP\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe
+E:\VP\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.pdb
+E:\VP\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.xml
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Bill.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CustomerPayment_Report_Form.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.DailyAccounts.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.DataBaseBackup.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Expenses.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmBalanceSheet.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Invoice.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Return.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Return.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.VendorPayment.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Form1.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.login_form.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Emp_Page.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Home.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Login_Page.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Customer_Master.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Product_Master.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Rate_Master.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Stock_Master.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Master.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Resources.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.password_Manager.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Copy_Bill.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CustomerReport_Form.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Customer_Payment_Report_Form.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.GSTSales_Rep.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Product_Report_Form.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Report_Form.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Return_Report_Form.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Rep.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Report_Particulars.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Return_Report_Form.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Stock_Report_Form.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Payment_Report_Form.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Report_Form.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Report_list.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.SplashScreen2.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.TESTFORM.resources
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ThugLife.vbproj.GenerateResource.Cache
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.exe
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.xml
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.pdb
+E:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ThugLife.vbprojResolveAssemblyReference.cache
+E:\Vjay\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe.config
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.exe
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.xml
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.pdb
+E:\Vjay\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe
+E:\Vjay\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.pdb
+E:\Vjay\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.xml
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ThugLife.vbprojResolveAssemblyReference.cache
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Bill.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CustomerPayment_Report_Form.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.DailyAccounts.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.DataBaseBackup.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Expenses.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmBalanceSheet.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Invoice.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Return.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Return.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.VendorPayment.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Form1.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.login_form.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Emp_Page.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Home.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Login_Page.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Customer_Master.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Product_Master.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Rate_Master.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Stock_Master.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Master.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Resources.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.password_Manager.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Copy_Bill.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CustomerReport_Form.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Customer_Payment_Report_Form.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.GSTSales_Rep.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Product_Report_Form.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Report_Form.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Return_Report_Form.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Rep.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Report_Particulars.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Return_Report_Form.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Stock_Report_Form.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Payment_Report_Form.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Report_Form.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Report_list.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.SplashScreen2.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.TESTFORM.resources
+E:\Vjay\ThugLife\ThugLife\ThugLife\obj\Debug\ThugLife.vbproj.GenerateResource.Cache
+D:\VP\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe.config
+D:\VP\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe
+D:\VP\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.pdb
+D:\VP\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.xml
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ThugLife.vbprojResolveAssemblyReference.cache
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Bill.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CustomerPayment_Report_Form.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.DailyAccounts.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.DataBaseBackup.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Expenses.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmBalanceSheet.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Invoice.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Return.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Return.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.VendorPayment.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Form1.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.login_form.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Emp_Page.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Home.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Login_Page.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Customer_Master.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Product_Master.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Rate_Master.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Stock_Master.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Master.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Resources.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.password_Manager.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Copy_Bill.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CustomerReport_Form.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Customer_Payment_Report_Form.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmDailyAccountsReport.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmExpensesReport.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.GSTSales_Rep.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Product_Report_Form.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Report_Form.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Return_Report_Form.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Rep.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Report_Particulars.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Return_Report_Form.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Stock_Report_Form.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Payment_Report_Form.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Report_Form.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Report_list.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.SplashScreen2.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.TESTFORM.resources
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ThugLife.vbproj.GenerateResource.Cache
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.exe
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.xml
+D:\VP\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.pdb
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe.config
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.pdb
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.xml
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Bill.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CustomerPayment_Report_Form.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.DailyAccounts.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.DataBaseBackup.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Expenses.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmBalanceSheet.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.frmCustomerCreditList.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.frmVendorCreditList.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_InvoiceAll_Report_Form.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Invoice.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Return.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Return.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.VendorPayment.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Form1.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.login_form.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Emp_Page.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Home.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Login_Page.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Customer_Master.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Product_Master.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Rate_Master.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Stock_Master.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Master.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Resources.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.password_Manager.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Copy_Bill.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CustomerReport_Form.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Customer_Payment_Report_Form.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmDailyAccountsReport.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmExpensesReport.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.GSTSales_Rep.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Product_Report_Form.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Report_Form.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Return_Report_Form.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Rep.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Report_Particulars.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Return_Report_Form.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Stock_Report_Form.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Payment_Report_Form.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Report_Form.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Report_list.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.SplashScreen2.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.TESTFORM.resources
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ThugLife.vbproj.GenerateResource.Cache
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.exe
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.xml
+C:\Users\Admin\Downloads\ThugLife-20_08_2018\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.pdb
+D:\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe.config
+D:\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe
+D:\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.pdb
+D:\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.xml
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Bill.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CashDiscountInvoice.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CustomerPayment_Report_Form.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.DailyAccounts.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.DataBaseBackup.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Expenses.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmBalanceSheet.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.TotalSales_Rep.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.frmCustomerCreditList.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.frmVendorCreditList.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_InvoiceAll_Report_Form.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Invoice.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Return.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Return.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.VendorPayment.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Form1.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.login_form.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Emp_Page.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Home.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Login_Page.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Customer_Master.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Product_Master.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Rate_Master.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Stock_Master.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Master.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Resources.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.password_Manager.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Copy_Bill.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CustomerReport_Form.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Customer_Payment_Report_Form.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmDailyAccountsReport.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmExpensesReport.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.GSTSales_Rep.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Product_Report_Form.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Report_Form.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Return_Report_Form.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Rep.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Report_Particulars.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Return_Report_Form.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Stock_Report_Form.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Payment_Report_Form.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Report_Form.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Report_list.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.SplashScreen2.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.TESTFORM.resources
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ThugLife.vbproj.GenerateResource.Cache
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.exe
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.xml
+D:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.pdb
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe.config
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.pdb
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.xml
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Bill.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CashDiscountInvoice.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CustomerPayment_Report_Form.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.DailyAccounts.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.DataBaseBackup.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Expenses.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmBalanceSheet.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.TotalSales_Rep.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.frmCustomerCreditList.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.frmVendorCreditList.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_InvoiceAll_Report_Form.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Invoice.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Return.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Return.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.VendorPayment.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Form1.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.login_form.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Emp_Page.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Home.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Login_Page.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Customer_Master.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Product_Master.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Rate_Master.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Stock_Master.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Master.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Resources.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.password_Manager.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Copy_Bill.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CustomerReport_Form.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Customer_Payment_Report_Form.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmDailyAccountsReport.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmExpensesReport.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.GSTSales_Rep.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Product_Report_Form.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Report_Form.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Return_Report_Form.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Rep.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Report_Particulars.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Return_Report_Form.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Stock_Report_Form.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Payment_Report_Form.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Report_Form.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Report_list.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.SplashScreen2.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.TESTFORM.resources
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ThugLife.vbproj.GenerateResource.Cache
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.exe
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.xml
+E:\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.pdb
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe.config
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.pdb
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.xml
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Bill.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CashDiscountInvoice.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CustomerPayment_Report_Form.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.DailyAccounts.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.DataBaseBackup.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Expenses.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmBalanceSheet.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.TotalSales_Rep.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.frmCustomerCreditList.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.frmVendorCreditList.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_InvoiceAll_Report_Form.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Invoice.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Return.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Return.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.VendorPayment.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Form1.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.login_form.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Emp_Page.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Home.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Login_Page.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Customer_Master.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Product_Master.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Rate_Master.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Stock_Master.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Master.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Resources.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.password_Manager.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Copy_Bill.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CustomerReport_Form.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Customer_Payment_Report_Form.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmDailyAccountsReport.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmExpensesReport.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.GSTSales_Rep.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Product_Report_Form.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Report_Form.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Return_Report_Form.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Rep.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Report_Particulars.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Return_Report_Form.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Stock_Report_Form.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Payment_Report_Form.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Report_Form.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Report_list.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.SplashScreen2.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.TESTFORM.resources
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ThugLife.vbproj.GenerateResource.Cache
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.exe
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.xml
+E:\THUG LIFE 05-201\THUG LIFE 05-201\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.pdb
+E:\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe.config
+E:\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe
+E:\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.pdb
+E:\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.xml
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Bill.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CashDiscountInvoice.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CustomerPayment_Report_Form.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.DailyAccounts.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.DataBaseBackup.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Expenses.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmBalanceSheet.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Total_Month_Report.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.PrintPreviewPage.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.TotalSales_Rep.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.frmCustomerCreditList.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.frmVendorCreditList.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_InvoiceAll_Report_Form.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Invoice.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Return.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Return.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.VendorPayment.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Form1.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.login_form.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Emp_Page.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Home.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Login_Page.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Customer_Master.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Product_Master.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Rate_Master.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Stock_Master.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Master.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Resources.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.password_Manager.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Copy_Bill.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.CustomerReport_Form.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Customer_Payment_Report_Form.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmDailyAccountsReport.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.FrmExpensesReport.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.GSTSales_Rep.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Product_Report_Form.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Report_Form.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Purchase_Return_Report_Form.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Rep.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Report_Particulars.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Return_Report_Form.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Stock_Report_Form.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Payment_Report_Form.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Vendor_Report_Form.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.Sales_Report_list.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.SplashScreen2.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.TESTFORM.resources
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ThugLife.vbproj.GenerateResource.Cache
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.exe
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.xml
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.pdb
+E:\ThugLife\ThugLife\ThugLife\obj\Debug\ThugLife.vbprojResolveAssemblyReference.cache
+D:\MIsoftware backupsoftwares\ThugLifeupdated\ThugLife\ThugLife\ThugLife\bin\Debug\ReadyMadeShop.exe.config
+D:\MIsoftware backupsoftwares\ThugLifeupdated\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.exe
+D:\MIsoftware backupsoftwares\ThugLifeupdated\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.xml
+D:\MIsoftware backupsoftwares\ThugLifeupdated\ThugLife\ThugLife\ThugLife\obj\Debug\ReadyMadeShop.pdb

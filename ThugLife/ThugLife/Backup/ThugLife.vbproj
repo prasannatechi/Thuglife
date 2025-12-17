@@ -1,0 +1,778 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="3.5" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{74F32163-8A39-4DD9-AE09-C8CC22675949}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>Mahil.My.MyApplication</StartupObject>
+    <RootNamespace>Mahil</RootNamespace>
+    <AssemblyName>Mahil</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Mahil.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Mahil.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Enterprise.Framework, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Enterprise.InfoStore, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Shared, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\Windows\assembly\GAC_MSIL\System.Web.Services\2.0.0.0__b03f5f7f11d50a3a\System.Web.Services.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Billing\Bill.Designer.vb">
+      <DependentUpon>Bill.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\Bill.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\Invoice.Designer.vb">
+      <DependentUpon>Invoice.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\Invoice.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\Purchase_Return.Designer.vb">
+      <DependentUpon>Purchase_Return.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\Purchase_Return.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\Sales_Return.Designer.vb">
+      <DependentUpon>Sales_Return.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\Sales_Return.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Bill_Report.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Bill_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Home\Form1.Designer.vb">
+      <DependentUpon>Form1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Home\Form1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Normal_Bill_Report.vb">
+      <DependentUpon>Normal_Bill_Report.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Home\Emp_Page.Designer.vb">
+      <DependentUpon>Emp_Page.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Home\Emp_Page.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Home\Home.designer.vb">
+      <DependentUpon>Home.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Home\Home.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login_Page.Designer.vb">
+      <DependentUpon>Login_Page.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Login_Page.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\password_Manager.Designer.vb">
+      <DependentUpon>password_Manager.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\password_Manager.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Product_Report.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Product_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Copy Bill.Designer.vb">
+      <DependentUpon>Copy Bill.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Copy Bill.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\CustomerReport_Form.Designer.vb">
+      <DependentUpon>CustomerReport_Form.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Report\CustomerReport_Form.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer_Report.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Customer_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Invoice_Report1.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Invoice_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Master\Customer_Master.Designer.vb">
+      <DependentUpon>Customer_Master.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Customer_Master.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Product_Master.Designer.vb">
+      <DependentUpon>Product_Master.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Product_Master.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Rate_Master.Designer.vb">
+      <DependentUpon>Rate_Master.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Rate_Master.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Stock_Master.Designer.vb">
+      <DependentUpon>Stock_Master.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Stock_Master.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Vendor_Master.Designer.vb">
+      <DependentUpon>Vendor_Master.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Vendor_Master.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modules\Common_Call.vb" />
+    <Compile Include="Modules\Module1.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="PurchaseReturn_Report.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PurchaseReturn_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Product_Report_Form.Designer.vb">
+      <DependentUpon>Product_Report_Form.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Product_Report_Form.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\Purchase_Report_Form.Designer.vb">
+      <DependentUpon>Purchase_Report_Form.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Purchase_Report_Form.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\Purchase_Return_Report_Form.Designer.vb">
+      <DependentUpon>Purchase_Return_Report_Form.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Purchase_Return_Report_Form.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\Sales_Rep.Designer.vb">
+      <DependentUpon>Sales_Rep.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Sales_Rep.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\Sales_Report_Particulars.Designer.vb">
+      <DependentUpon>Sales_Report_Particulars.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Sales_Report_Particulars.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\Sales_Return_Report_Form.Designer.vb">
+      <DependentUpon>Sales_Return_Report_Form.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Sales_Return_Report_Form.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\Stock_Report_Form.Designer.vb">
+      <DependentUpon>Stock_Report_Form.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Stock_Report_Form.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\Vendor_Report_Form.Designer.vb">
+      <DependentUpon>Vendor_Report_Form.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Vendor_Report_Form.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SalesReturn_Report.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SalesReturn_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales_Report.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Sales_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Sales_Report_list.Designer.vb">
+      <DependentUpon>Sales_Report_list.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Sales_Report_list.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SplashScreen2.designer.vb">
+      <DependentUpon>SplashScreen2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SplashScreen2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Stock_Report.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Stock_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Vendor_Report.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Vendor_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Billing\Bill.resx">
+      <DependentUpon>Bill.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\Invoice.resx">
+      <DependentUpon>Invoice.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\Purchase_Return.resx">
+      <DependentUpon>Purchase_Return.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\Sales_Return.resx">
+      <DependentUpon>Sales_Return.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Bill_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Bill_Report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Home\Form1.resx">
+      <DependentUpon>Form1.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Normal_Bill_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Normal_Bill_Report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Customer_Report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Home\Emp_Page.resx">
+      <DependentUpon>Emp_Page.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Home\Home.resx">
+      <DependentUpon>Home.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Invoice_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Invoice_Report1.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login_Page.resx">
+      <DependentUpon>Login_Page.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Customer_Master.resx">
+      <DependentUpon>Customer_Master.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Product_Master.resx">
+      <DependentUpon>Product_Master.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Rate_Master.resx">
+      <DependentUpon>Rate_Master.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Stock_Master.resx">
+      <DependentUpon>Stock_Master.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Vendor_Master.resx">
+      <DependentUpon>Vendor_Master.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\password_Manager.resx">
+      <DependentUpon>password_Manager.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Product_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Product_Report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PurchaseReturn_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PurchaseReturn_Report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Copy Bill.resx">
+      <DependentUpon>Copy Bill.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\CustomerReport_Form.resx">
+      <DependentUpon>CustomerReport_Form.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Product_Report_Form.resx">
+      <DependentUpon>Product_Report_Form.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Purchase_Report_Form.resx">
+      <DependentUpon>Purchase_Report_Form.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Purchase_Return_Report_Form.resx">
+      <DependentUpon>Purchase_Return_Report_Form.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Sales_Rep.resx">
+      <DependentUpon>Sales_Rep.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Sales_Report_Particulars.resx">
+      <DependentUpon>Sales_Report_Particulars.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Sales_Return_Report_Form.resx">
+      <DependentUpon>Sales_Return_Report_Form.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Stock_Report_Form.resx">
+      <DependentUpon>Stock_Report_Form.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Vendor_Report_Form.resx">
+      <DependentUpon>Vendor_Report_Form.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SalesReturn_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>SalesReturn_Report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Sales_Report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Sales_Report_list.resx">
+      <DependentUpon>Sales_Report_list.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SplashScreen2.resx">
+      <DependentUpon>SplashScreen2.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Stock_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Stock_Report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Vendor_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Vendor_Report.vb</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\001_29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\001_49.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\001_291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\001_491.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\47057982.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\470579821.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1202462187.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1688041475.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\12024621871.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\16880414751.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\100227023905969.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1002270239059691.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\41267841319675478.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\412678413196754781.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\924988520653134968.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\9238151652085246077.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\92381516520852460771.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\9249885206531349681.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\a_Container-Icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\a_Container-Icon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\About-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\About-icon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add-Male-User-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add-Male-User-icon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bg1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bground.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bground1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\customer_male_light_256.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\customer_male_light_2561.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\customer_male_light_2562.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\customer_male_light_25611.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\custom-reports.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\custom-reports1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\deliverables.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\deliverables1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gnome_panel_force_quit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gnome_panel_force_quit1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\insert_to_shopping_cart.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\insert_to_shopping_cart1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\inventory_categories.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\inventory_categories1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Inventory_Customer.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\loading.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login1.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LorryGreen.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LorryGreen1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\maintenance.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\maintenance1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pearl.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pioneer_Textile.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\P-iphoneshop.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\P-iphoneshop1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\progressBar.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Purchase_Dollar.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\records-shop.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\records-shop1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Sales_Dollar.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Search1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\select.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\select1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Shopping cart icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Shopping cart icon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shopping-basket-add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shopping-basket-add1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Subvert-Windows-Explorer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Subvert-Windows-Explorer1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\System_Preferences_icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\System_Preferences_icon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\type-list.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\type-list1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\unlocked_01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\unlocked_011.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user_delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user_delete1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Vendor_Img.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\vista_login1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\vista_login11.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Windows-help1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\app.manifest" />
+    <None Include="Resources\Windows-help11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\business-presentation1.png" />
+    <None Include="Resources\018-for-sale.png" />
+    <None Include="Resources\packing-3.png" />
+    <None Include="Resources\business-presentation11.png" />
+    <None Include="Resources\014-cash.png" />
+    <None Include="Resources\021-cash-register-11.png" />
+    <None Include="Resources\043-invoice.png" />
+    <None Include="Resources\040-credit-card.png" />
+    <None Include="Resources\025-atm.png" />
+    <None Include="Resources\044-analytics.png" />
+    <None Include="Resources\bars-chart-11.png" />
+    <None Include="Resources\business-presentation12.png" />
+    <None Include="Resources\bars-chart-111.png" />
+    <None Include="Resources\bars-chart3.png" />
+    <None Include="Resources\bars-chart2.png" />
+    <None Include="Resources\bars-chart31.png" />
+    <None Include="Resources\bars-chart32.png" />
+    <None Include="Resources\bars-chart-112.png" />
+    <None Include="Resources\bars-chart-113.png" />
+    <None Include="Resources\boss-11.png" />
+    <None Include="Resources\013-settings2.png" />
+    <Content Include="Resources\Screen_Title.jpg" />
+    <None Include="app.config" />
+    <None Include="Resources\Screen_Title1.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

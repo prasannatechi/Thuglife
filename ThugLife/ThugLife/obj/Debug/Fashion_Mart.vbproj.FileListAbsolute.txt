@@ -1,0 +1,51 @@
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Home.resources
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Product_Master.resources
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Rate_Master.resources
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Stock_Master.resources
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Resources.resources
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.vbproj.GenerateResource.Cache
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\bin\Debug\Fashion_Mart.exe
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\bin\Debug\Fashion_Mart.pdb
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\bin\Debug\Fashion_Mart.xml
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.exe
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.xml
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.pdb
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Customer_Master.resources
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Invoice.resources
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Vendor_Master.resources
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Bill.resources
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Sales_Return.resources
+C:\Users\GVP\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Purchase_Return.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\bin\Debug\Fashion_Mart.exe
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\bin\Debug\Fashion_Mart.pdb
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\bin\Debug\Fashion_Mart.xml
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Bill.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Invoice.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Purchase_Return.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Sales_Return.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Home.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Customer_Master.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Product_Master.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Rate_Master.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Stock_Master.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Vendor_Master.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Resources.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Copy_Bill.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.CustomerReport_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Product_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Purchase_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Purchase_Return_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Sales_Rep.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Sales_Return_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Stock_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.Vendor_Report_Form.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.SplashScreen2.resources
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.vbproj.GenerateResource.Cache
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.exe
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.xml
+C:\Documents and Settings\Pearl Sys\Desktop\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.pdb
+D:\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.exe
+D:\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.xml
+D:\Fashion_Mart\Fashion_Mart\obj\Debug\Fashion_Mart.pdb
